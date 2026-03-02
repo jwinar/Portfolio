@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Justin — Portfolio</title>
+    <meta
+      name="description"
+      content="Justin's portfolio: projects, skills, and ways to get in touch."
+    />
+
+    <meta property="og:title" content="Justin — Portfolio" />
+    <meta
+      property="og:description"
+      content="Projects, skills, and contact details for Justin."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-row">
+        <a class="brand" href="#top" aria-label="Go to top">Justin</a>
+
+        <nav class="nav" id="primary-nav" aria-label="Primary" data-nav>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="Intro">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Data • Hospitality • Analytics</p>
+            <h1>Turn data into clear decisions.</h1>
+            <p class="lead">
+              I combine 17+ years of customer-facing hospitality experience with data analytics to drive better operations, guest satisfaction, and revenue growth.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn--primary" href="#contact">Get in touch</a>
+              <a class="btn btn--ghost" href="#projects">See my work</a>
+            </div>
+
+            <div class="link-row" aria-label="Links">
+              <a
+                class="pill"
+                href="https://www.linkedin.com/in/justin-winartha-492599132/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a class="pill" href="mailto:justwinartha@gmail.com">Email</a>
+            </div>
+
+            <ul class="meta-list" aria-label="Highlights">
+              <li>Google Data Analytics Certified</li>
+              <li>Microsoft & LinkedIn Specialist</li>
+              <li>17+ years hospitality operations</li>
+            </ul>
+          </div>
+
+          <div
+            class="hero-card tilt reveal"
+            data-tilt
+            data-tilt-max="18"
+            data-tilt-glare="0.22"
+            data-tilt-depth="32"
+          >
+            <div class="hero-card__top">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+            </div>
+            <div class="hero-card__body">
+              <p class="code-line">
+                <span class="k">const</span> focus = [<span class="s">"data"</span>, <span class="s">"ops"</span>,
+                <span class="s">"guests"</span>];
+              </p>
+              <p class="code-line">
+                <span class="k">const</span> stack = [<span class="s">"analysis"</span>,
+                <span class="s">"dashboards"</span>, <span class="s">"insights"</span>];
+              </p>
+              <p class="code-line"><span class="k">let</span> available = <span class="k">true</span>;</p>
+
+              <div class="mini-grid" aria-label="Quick stats">
+                <div class="mini">
+                  <p class="mini__k">Specialty</p>
+                  <p class="mini__v">Analytics</p>
+                </div>
+                <div class="mini">
+                  <p class="mini__k">Focus</p>
+                  <p class="mini__v">Data</p>
+                </div>
+                <div class="mini">
+                  <p class="mini__k">Goal</p>
+                  <p class="mini__v">Impact</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-label="Projects">
+        <div class="container">
+          <div class="section-title reveal">
+            <h2>Featured Work</h2>
+            <p>Projects where I've applied data analysis and software development skills to real challenges.</p>
+          </div>
+
+          <div class="project-grid">
+            <article
+              class="card project-card tilt reveal"
+              data-tilt
+              data-tilt-max="14"
+              data-tilt-glare="0.16"
+              data-tilt-depth="26"
+            >
+              <header class="project-head">
+                <div>
+                  <h3>Hotel Ops Dashboard</h3>
+                  <p style="margin: 0.3rem 0 0; color: var(--text-secondary); font-size: 0.9rem;">Concept</p>
+                </div>
+                <span class="badge">Data Story</span>
+              </header>
+              <p>
+                A dashboard concept inspired by my Room Controller experience. Tracks occupancy, ADR, RevPAR, and guest sentiment to power daily operational decisions.
+              </p>
+              <ul class="chip-row" aria-label="Tech used">
+                <li class="chip">Data analysis</li>
+                <li class="chip">Hospitality KPIs</li>
+                <li class="chip">Reporting</li>
+              </ul>
+              <div class="project-links">
+                <span class="muted">Internal concept — ask me about it</span>
+              </div>
+            </article>
+
+            <article
+              class="card project-card tilt reveal"
+              data-tilt
+              data-tilt-max="14"
+              data-tilt-glare="0.16"
+              data-tilt-depth="26"
+            >
+              <header class="project-head">
+                <div>
+                  <h3>Data Job Simulations</h3>
+                  <p style="margin: 0.3rem 0 0; color: var(--text-secondary); font-size: 0.9rem;">Completed</p>
+                </div>
+                <span class="badge badge--soft">Deloitte & Citi</span>
+              </header>
+              <p>
+                Completed data analytics virtual job simulations from Deloitte and Citi. Focused on cleaning data, exploring business metrics, and presenting insights to stakeholders.
+              </p>
+              <ul class="chip-row" aria-label="Tech used">
+                <li class="chip">Data cleaning</li>
+                <li class="chip">Excel analysis</li>
+                <li class="chip">Business insights</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="link"
+                  href="https://www.theforage.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Learn more →
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card project-card tilt reveal"
+              data-tilt
+              data-tilt-max="14"
+              data-tilt-glare="0.16"
+              data-tilt-depth="26"
+            >
+              <header class="project-head">
+                <div>
+                  <h3>WhatsApp Clone</h3>
+                  <p style="margin: 0.3rem 0 0; color: var(--text-secondary); font-size: 0.9rem;">Academic</p>
+                </div>
+                <span class="badge badge--soft">Software Dev</span>
+              </header>
+              <p>
+                Android messaging app built with Java and Firebase. Implements real-time messaging, user authentication, and media sharing features.
+              </p>
+              <ul class="chip-row" aria-label="Tech used">
+                <li class="chip">Java</li>
+                <li class="chip">Firebase</li>
+                <li class="chip">Android Studio</li>
+              </ul>
+              <div class="project-links">
+                <span class="muted">School project</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="skills" aria-label="Skills">
+        <div class="container">
+          <div class="skills-layout" data-scroll-story>
+            <div class="skills-left">
+              <p class="eyebrow">The Journey</p>
+              <h2>From hotel floor to data insights.</h2>
+              <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin: 1.5rem 0 0;">
+                My unique path blends 17+ years of hands-on hospitality operations with data analytics training. I understand both the human side and the numbers.
+              </p>
+
+              <div class="skill-groups">
+                <div class="skill-group">
+                  <h3>Core Strengths</h3>
+                  <ul class="chip-row" aria-label="Core analytics skills">
+                    <li class="chip">Data analysis</li>
+                    <li class="chip">Metrics & KPIs</li>
+                    <li class="chip">Operations</li>
+                    <li class="chip">Problem solving</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <h3>Certifications</h3>
+                  <ul class="chip-row" aria-label="Certificates">
+                    <li class="chip">Google Data Analytics</li>
+                    <li class="chip">Microsoft Learning</li>
+                    <li class="chip">LinkedIn Specialist</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills-right">
+              <article class="scroll-step card reveal" data-scroll-step>
+                <h3>01 · Foundations</h3>
+                <p>
+                  Built solid data fundamentals through Google, Microsoft, LinkedIn, Deloitte, and Citi programs. Learned data cleaning, exploratory analysis, visualization, and stakeholder communication.
+                </p>
+                <ul class="chip-row" aria-label="Foundation topics">
+                  <li class="chip">Data analytics basics</li>
+                  <li class="chip">Excel & spreadsheets</li>
+                  <li class="chip">SQL fundamentals</li>
+                </ul>
+              </article>
+
+              <article class="scroll-step card reveal" data-scroll-step>
+                <h3>02 · Hospitality Expertise</h3>
+                <p>
+                  17+ years as a Room Controller, Night Auditor, and Guest Service Agent. Deep knowledge of room inventory, revenue management, guest feedback loops, and daily operational metrics.
+                </p>
+                <ul class="chip-row" aria-label="Hospitality metrics">
+                  <li class="chip">Occupancy rates</li>
+                  <li class="chip">Revenue metrics</li>
+                  <li class="chip">Guest satisfaction</li>
+                </ul>
+              </article>
+
+              <article class="scroll-step card reveal" data-scroll-step>
+                <h3>03 · Operations & Systems</h3>
+                <p>
+                  Expert in hotel systems like OPERA and Guest Centrix. Strong track record of maintaining accurate data, managing inventory, processing financial transactions, and generating reliable reports.
+                </p>
+                <ul class="chip-row" aria-label="Operations skills">
+                  <li class="chip">OPERA PMS</li>
+                  <li class="chip">Guest Centrix</li>
+                  <li class="chip">Data accuracy</li>
+                </ul>
+              </article>
+
+              <article
+                class="scroll-step card tilt reveal"
+                data-scroll-step
+                data-tilt
+                data-tilt-max="10"
+                data-tilt-glare="0.16"
+                data-tilt-depth="22"
+              >
+                <h3>04 · Data-Driven Leadership</h3>
+                <p>
+                  Combine analytical rigor with strong communication and customer service. Translate complex data into actionable insights for teams and stakeholders.
+                </p>
+                <ul class="chip-row" aria-label="People skills">
+                  <li class="chip">Communication</li>
+                  <li class="chip">Leadership</li>
+                  <li class="chip">Storytelling</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="about" aria-label="About">
+        <div class="container two-col">
+          <div class="reveal">
+            <h2>About Me</h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8;">
+              I'm a hospitality professional who discovered a passion for data. I hold a Software Development degree and have invested in serious data analytics training through Google, Microsoft, and industry leaders.
+            </p>
+            <ul class="checklist">
+              <li>Data-driven decisions that respect the guest and team experience</li>
+              <li>Curious about how operations, people, and metrics connect</li>
+              <li>Committed to continuous learning and growth</li>
+              <li>17+ years building trust and solving problems in hospitality</li>
+            </ul>
+          </div>
+          <aside class="aside reveal">
+            <h3>What I'm Looking For</h3>
+            <p>
+              Roles where I can blend hospitality domain knowledge with analytics — whether that's operational dashboards, revenue reporting, guest experience metrics, or decision support systems.
+            </p>
+            <div class="divider"></div>
+            <p style="margin: 0; font-size: 0.95rem;">
+              <strong>Open to:</strong> Data analyst roles, operations analytics, business intelligence, and hybrid positions that value both technical skills and industry experience.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-label="Contact">
+        <div class="container">
+          <div class="section-title reveal" style="text-align: center; margin: 0 auto 3rem; max-width: 600px;">
+            <h2>Let's Connect</h2>
+            <p>Have a question or opportunity? Send me a message below or reach out directly.</p>
+          </div>
+
+          <form class="form reveal" action="#" method="post">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit" style="width: 100%; margin-top: 1rem;">Send Message</button>
+            <p class="form-note">This demo form won't submit anywhere yet — but you can reach me on LinkedIn or via email.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p class="muted">© <span data-year></span> Justin. All rights reserved.</p>
+        <a class="muted" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
