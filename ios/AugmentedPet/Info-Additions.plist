@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Keys to add to the generated Info.plist (Xcode's default SwiftUI App template
+  manages Info.plist via build settings, so add these under
+  Target > Info > Custom iOS Target Properties).
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Augmented Pet uses the camera to place your pet in the room around you.</string>
+</dict>
+</plist>
